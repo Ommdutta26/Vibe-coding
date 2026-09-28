@@ -1,7 +1,7 @@
 # Subscription Tracker & Renewal Dashboard (MERN)
 
 A personal finance dashboard that aggregates recurring SaaS/streaming
-subscriptions, tracks renewal dates, and monitors monthly cash-flow burn.
+subscriptions, tracks renewal dates, and monitors monthly cash-flow burn. Done as a vibe coded round at Quantiphi
 
 ## Stack
 - **M**ongoDB + Mongoose
